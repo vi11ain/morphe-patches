@@ -1,4 +1,4 @@
-package dev.yuval.patches.moovit
+package app.morphe.patches.moovit
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.StringComparisonType
@@ -17,8 +17,8 @@ import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
 import com.android.tools.smali.dexlib2.iface.reference.FieldReference
-import dev.yuval.patches.shared.Constants.COMPATIBILITY_MOOVIT
-import dev.yuval.patches.shared.sharedExtensionPatch
+import app.morphe.patches.shared.Constants.COMPATIBILITY_MOOVIT
+import app.morphe.patches.shared.sharedExtensionPatch
 
 private val updateProducts = Fingerprint(
     name = "invokeSuspend",
@@ -35,7 +35,7 @@ private fun MutableMethod.applyLocalProducts(resultIndex: Int) {
     check(result.opcode == Opcode.MOVE_RESULT_OBJECT)
     val products = (result as OneRegisterInstruction).registerA
     addInstructions(resultIndex + 1, """
-        invoke-static/range {v$products .. v$products}, Ldev/yuval/extension/Subscription;->withAdFree(Ljava/util/Set;)Ljava/util/Set;
+        invoke-static/range {v$products .. v$products}, Lapp/morphe/extension/Subscription;->withAdFree(Ljava/util/Set;)Ljava/util/Set;
         move-result-object v$products
     """.trimIndent())
 }
@@ -89,7 +89,7 @@ private fun MutableMethod.useLocalState(index: Int) {
         else -> throw PatchException("Unexpected subscription predicate instruction")
     }
     replaceInstruction(index,
-        "invoke-static/range {v$receiver .. v$receiver}, Ldev/yuval/extension/Subscription;->isInactive(Ljava/util/Collection;)Z")
+        "invoke-static/range {v$receiver .. v$receiver}, Lapp/morphe/extension/Subscription;->isInactive(Ljava/util/Collection;)Z")
 }
 
 private fun MutableMethod.useSingleSubscriptionCheck() {
@@ -108,7 +108,7 @@ private val subscriptionStateFingerprint = Fingerprint(
     parameters = emptyList(),
 )
 
-// Port of the local state changes from Yuval's original SubscriptionPatch.
+// Port of the local state changes from vi11ain's original SubscriptionPatch.
 val moovitSubscriptionPatch = patch(
     name = "Unlock Moovit+",
     description = "Uses the same local subscription state for startup, live updates, one-time checks and the Moovit+ tab. Does not grant server-side access.",

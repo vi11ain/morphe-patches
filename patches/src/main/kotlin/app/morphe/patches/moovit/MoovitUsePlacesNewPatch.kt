@@ -1,12 +1,12 @@
 // Adapted from kveld9 Extra Patches. Keep Moovit map configuration independent.
-package dev.yuval.patches.moovit
+package app.morphe.patches.moovit
 
 import app.morphe.patcher.StringComparisonType
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
 import app.morphe.patcher.patch.bytecodePatch
-import dev.yuval.patches.shared.Constants.COMPATIBILITY_MOOVIT
-import dev.yuval.patches.shared.getReference
+import app.morphe.patches.shared.Constants.COMPATIBILITY_MOOVIT
+import app.morphe.patches.shared.getReference
 import app.morphe.patcher.util.proxy.mutableTypes.MutableMethod
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
@@ -23,6 +23,7 @@ val moovitUsePlacesNewPatch = bytecodePatch(
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_MOOVIT)
+    dependsOn(moovitSpoofSignaturePatch)
 
     execute {
         val legacyTypes = classDefByStrings(LEGACY_PROVIDER_MARKER, StringComparisonType.EQUALS)

@@ -1,5 +1,5 @@
 // Adapted from kveld9 Extra Patches for vi11ain Patches, 2026-12-20.
-package dev.yuval.patches.shared
+package app.morphe.patches.shared
 
 import org.w3c.dom.Element
 import org.w3c.dom.Node

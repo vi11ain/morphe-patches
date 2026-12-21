@@ -1,10 +1,10 @@
 // Adapted from kveld9 Extra Patches for vi11ain Patches, 2026-12-20.
-package dev.yuval.patches.moovit
+package app.morphe.patches.moovit
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.patch.bytecodePatch
-import dev.yuval.patches.shared.Constants
+import app.morphe.patches.shared.Constants
 
 private val rateUsBottomSheetFingerprint = Fingerprint(
     definingClass = "Lcom/moovit/app/gcm/popup/rate/RateUsBottomSheetDialogFragment;",

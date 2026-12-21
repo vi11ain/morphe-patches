@@ -10,7 +10,7 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "dev.yuval.patches"
+group = "app.morphe.patches"
 
 val repositoryUrl = providers.environmentVariable("GITHUB_REPOSITORY")
     .map { "https://github.com/$it" }

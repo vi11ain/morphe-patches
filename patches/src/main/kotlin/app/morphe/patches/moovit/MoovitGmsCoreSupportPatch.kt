@@ -1,4 +1,4 @@
-package dev.yuval.patches.moovit
+package app.morphe.patches.moovit
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.StringComparisonType.STARTS_WITH
@@ -14,9 +14,9 @@ import app.morphe.patcher.string
 import app.morphe.patches.all.misc.gms.gmsCorePackageQueriesPatch
 import app.morphe.util.getEndEntityCertificate
 import com.android.tools.smali.dexlib2.Opcode
-import dev.yuval.patches.shared.Constants.COMPATIBILITY_MOOVIT
-import dev.yuval.patches.shared.Constants.MOOVIT_PACKAGE_NAME
-import dev.yuval.patches.shared.sharedExtensionPatch
+import app.morphe.patches.shared.Constants.COMPATIBILITY_MOOVIT
+import app.morphe.patches.shared.Constants.MOOVIT_PACKAGE_NAME
+import app.morphe.patches.shared.sharedExtensionPatch
 import java.security.MessageDigest
 
 private const val GMS = "app.revanced.android.gms"
@@ -101,7 +101,7 @@ val moovitGmsCoreSupportPatch = patch(
             check(body.registerCount == 3 && body.instructions[0].opcode == Opcode.SGET_OBJECT &&
                 body.instructions[1].opcode == Opcode.IF_NEZ)
             loader.addInstructions(2, """
-                invoke-static {p0}, Ldev/yuval/extension/GmsCore;->mapsContext(Landroid/content/Context;)Landroid/content/Context;
+                invoke-static {p0}, Lapp/morphe/extension/GmsCore;->mapsContext(Landroid/content/Context;)Landroid/content/Context;
                 move-result-object v0
                 if-eqz v0, :stock
                 sput-object v0, Lhju;->a:Landroid/content/Context;
@@ -154,7 +154,7 @@ val moovitGmsCoreSupportPatch = patch(
         replaceStrings(redirects.map { (from, to) -> string(from) to to })
         // The extension needs the original package name to select the system location service.
         replaceStrings(string("com.google.android.gms")) { method, _, value ->
-            if (method.definingClass == "Ldev/yuval/extension/GmsCore;") value else GMS
+            if (method.definingClass == "Lapp/morphe/extension/GmsCore;") value else GMS
         }
         for ((from, to) in prefixes) {
             replaceStrings(string(from, STARTS_WITH)) { _, _, value -> value.replaceFirst(from, to) }
@@ -164,18 +164,18 @@ val moovitGmsCoreSupportPatch = patch(
             servicePackage.method.addInstructions(0, """
                 invoke-virtual {p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getStartServiceAction()Ljava/lang/String;
                 move-result-object p0
-                invoke-static {p0}, Ldev/yuval/extension/GmsCore;->servicePackage(Ljava/lang/String;)Ljava/lang/String;
+                invoke-static {p0}, Lapp/morphe/extension/GmsCore;->servicePackage(Ljava/lang/String;)Ljava/lang/String;
                 move-result-object p0
                 return-object p0
             """.trimIndent())
         }
         servicesAvailable.method.addInstructions(0, """
-            invoke-static/range {p0 .. p1}, Ldev/yuval/extension/GmsCore;->availability(Landroid/content/Context;I)I
+            invoke-static/range {p0 .. p1}, Lapp/morphe/extension/GmsCore;->availability(Landroid/content/Context;I)I
             move-result v0
             return v0
         """.trimIndent())
         homeCreated.method.addInstructions(
-            0, "invoke-static/range {p0 .. p0}, Ldev/yuval/extension/GmsCore;->check(Landroid/content/Context;)V",
+            0, "invoke-static/range {p0 .. p0}, Lapp/morphe/extension/GmsCore;->check(Landroid/content/Context;)V",
         )
     }
 }

@@ -1,11 +1,11 @@
-package dev.yuval.patches.moovit
+package app.morphe.patches.moovit
 
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.patch.resourceFile
 import app.morphe.patcher.patch.resourceXml
 import app.morphe.patcher.patch.stringOption
 import app.morphe.util.inputStreamFromBundledResource
-import dev.yuval.patches.shared.Constants.COMPATIBILITY_MOOVIT
+import app.morphe.patches.shared.Constants.COMPATIBILITY_MOOVIT
 
 val changeMoovitName = patch(
     name = "Change app name",

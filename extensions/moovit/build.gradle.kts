@@ -3,5 +3,5 @@ extension {
 }
 
 android {
-    namespace = "dev.yuval.extension"
+    namespace = "app.morphe.extension"
 }

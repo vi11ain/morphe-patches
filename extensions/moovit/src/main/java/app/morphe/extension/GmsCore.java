@@ -1,4 +1,4 @@
-package dev.yuval.extension;
+package app.morphe.extension;
 
 import android.content.Context;
 import android.content.pm.PackageInfo;

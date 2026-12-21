@@ -1,18 +1,18 @@
 // Adapted from kveld9 Extra Patches for vi11ain Patches, 2026-12-20.
-package dev.yuval.patches.moovit
+package app.morphe.patches.moovit
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.patch.bytecodePatch
 import app.morphe.patcher.patch.resourcePatch
-import dev.yuval.patches.shared.ANDROID_XML_NAMESPACE
-import dev.yuval.patches.shared.Constants
-import dev.yuval.patches.shared.childrenNamed
-import dev.yuval.patches.shared.disableComponentsByName
-import dev.yuval.patches.shared.removeChildren
-import dev.yuval.patches.shared.replaceWithReturnBoolean
-import dev.yuval.patches.shared.replaceWithReturnVoid
-import dev.yuval.patches.shared.setApplicationMetaData
-import dev.yuval.patches.shared.stripPermissionsWhere
+import app.morphe.patches.shared.ANDROID_XML_NAMESPACE
+import app.morphe.patches.shared.Constants
+import app.morphe.patches.shared.childrenNamed
+import app.morphe.patches.shared.disableComponentsByName
+import app.morphe.patches.shared.removeChildren
+import app.morphe.patches.shared.replaceWithReturnBoolean
+import app.morphe.patches.shared.replaceWithReturnVoid
+import app.morphe.patches.shared.setApplicationMetaData
+import app.morphe.patches.shared.stripPermissionsWhere
 import org.w3c.dom.Element
 
 private val moovitTelemetryResourcePatch = resourcePatch(
