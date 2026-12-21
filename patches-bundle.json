@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-21T19:12:50",
-  "description": "## 1.0.0 (2026-12-21)\n\n### ✨ New Features\n\n* add Moovit patches for Android location, maps, privacy and customization ([bc5ae78](https://github.com/vi11ain/morphe-patches/commit/bc5ae78e372b611eafb4eaf6714070c1f585322d))\n* enable Places API (New) for Moovit autocomplete ([ddeee0c](https://github.com/vi11ain/morphe-patches/commit/ddeee0c1efc571d7d071feb250bcf9a8d7268bb4))",
-  "download_url": "https://github.com/vi11ain/morphe-patches/releases/download/v1.0.0/patches-1.0.0.mpp",
+  "created_at": "2026-12-21T19:50:54",
+  "description": "## [1.0.1](https://github.com/vi11ain/morphe-patches/compare/v1.0.0...v1.0.1) (2026-12-21)\n\n### 🐛 Bug Fixes\n\n* add spoof dependency ([398fedd](https://github.com/vi11ain/morphe-patches/commit/398fedd248d7699774f62adcd26ffff0a33f8e57))\n* remove patches size constraint ([dd80016](https://github.com/vi11ain/morphe-patches/commit/dd80016e233781f359a3d5b51e7458ff800b7399))",
+  "download_url": "https://github.com/vi11ain/morphe-patches/releases/download/v1.0.1/patches-1.0.1.mpp",
   "signature_download_url": "",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
