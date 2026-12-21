@@ -17,9 +17,9 @@ val repositoryUrl = providers.environmentVariable("GITHUB_REPOSITORY")
 
 patches {
     about {
-        name = "Yuval Patches"
+        name = "vi11ain Patches"
         description = "Moovit patches for Android location, MicroG-RE maps, privacy and customization."
-        author = "Yuval"
+        author = "vi11ain"
         source = repositoryUrl.getOrElse("https://github.com/vi11ain/morphe-patches")
         website = source
         contact = repositoryUrl.map { "$it/issues" }.getOrElse("https://github.com/vi11ain/morphe-patches/issues")

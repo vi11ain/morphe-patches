@@ -1,9 +1,9 @@
-# Yuval Patches
+# vi11ain Patches
 
 Community patches for **Moovit 5.207.1.1819** on Android. Use Android’s location provider for navigation, load maps through MicroG-RE, reduce tracking and customize the launcher.
 
 <a href="https://morphe.software/add-source?github=vi11ain/morphe-patches">
-  <img src=".github/assets/add-to-morphe.svg" alt="Add Yuval Patches to Morphe" height="48">
+  <img src=".github/assets/add-to-morphe.svg" alt="Add vi11ain Patches to Morphe" height="48">
 </a>
 
 ## Install
@@ -49,6 +49,6 @@ On Windows use `.\gradlew.bat`. The Gradle task verifies the bundle, writes the 
 
 Maintained by [vi11ain](https://github.com/vi11ain). Independent of Moovit and the Morphe project.
 
-Based on the [Morphe patches template](https://github.com/MorpheApp/morphe-patches-template/tree/14c57f5) and [Morphe Patches Library](https://github.com/MorpheApp/morphe-patches-library). Parts of the Moovit patches were adapted from [kveld9 Extra Patches](https://codeberg.org/kveld9/kveld-extra-morphe-patches/src/commit/0c6bd5382ff8699cffb7e347f9606d3cec10524b). GmsCore and subscription support build on Yuval’s earlier project. [ShindouAris](https://github.com/ShindouAris/morphe-patches) and [Adobo](https://github.com/jkennethcarino/adobo) inspired the location option and repository organization.
+Based on the [Morphe patches template](https://github.com/MorpheApp/morphe-patches-template/tree/14c57f5) and [Morphe Patches Library](https://github.com/MorpheApp/morphe-patches-library). Parts of the Moovit patches were adapted from [kveld9 Extra Patches](https://codeberg.org/kveld9/kveld-extra-morphe-patches/src/commit/0c6bd5382ff8699cffb7e347f9606d3cec10524b). GmsCore and subscription support build on vi11ain’s earlier project. [ShindouAris](https://github.com/ShindouAris/morphe-patches) and [Adobo](https://github.com/jkennethcarino/adobo) inspired the location option and repository organization.
 
 Distributed under [GPLv3](LICENSE). See [NOTICE](NOTICE) and [library notices](NOTICE-library).

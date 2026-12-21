@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        # Yuval Patches bug report
+        # vi11ain Patches bug report
 
         Before creating a new bug report, please keep the following in mind:
 

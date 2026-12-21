@@ -10,7 +10,7 @@
 
 ### Suggested submission note
 
-> Yuval Patches supports Moovit 5.207.1.1819 (com.tranzmate). Eight patches cover Places autocomplete, Android location, MicroG-RE maps, privacy, rating prompts, local Moovit+ UI and optional launcher branding. The repository publishes an MPP with a bundle descriptor and patch catalog.
+> vi11ain Patches supports Moovit 5.207.1.1819 (com.tranzmate). Eight patches cover Places autocomplete, Android location, MicroG-RE maps, privacy, rating prompts, local Moovit+ UI and optional launcher branding. The repository publishes an MPP with a bundle descriptor and patch catalog.
 
 ## Later releases
 
