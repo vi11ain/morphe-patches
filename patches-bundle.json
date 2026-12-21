@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-21T19:12:50",
+  "description": "## 1.0.0 (2026-12-21)\n\n### ✨ New Features\n\n* add Moovit patches for Android location, maps, privacy and customization ([bc5ae78](https://github.com/vi11ain/morphe-patches/commit/bc5ae78e372b611eafb4eaf6714070c1f585322d))\n* enable Places API (New) for Moovit autocomplete ([ddeee0c](https://github.com/vi11ain/morphe-patches/commit/ddeee0c1efc571d7d071feb250bcf9a8d7268bb4))",
+  "download_url": "https://github.com/vi11ain/morphe-patches/releases/download/v1.0.0/patches-1.0.0.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "1.0.0"
 }
