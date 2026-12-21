@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0** (`main`) · **7 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0** (`main`) · **8 patches** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -17,5 +17,6 @@
 | **Remove Rate Us Prompts** | Suppresses the in-app rating prompt and its store redirect. |
 | **Unlock Moovit+** | Uses the same local subscription state for startup, live updates, one-time checks and the Moovit+ tab. Does not grant server-side access. |
 | **Use Android location provider** | Use Moovit's built-in Android LocationManager for navigation and background updates. Leave off for automatic provider selection. |
+| **Use Places API (New)** | Switches search autocomplete from Places API (Legacy) to Places API (New). Legacy Places is not available in new Cloud projects. Requires Places API (New) to be enabled for the API key. |
 
 ---
