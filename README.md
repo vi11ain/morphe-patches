@@ -1,6 +1,6 @@
 # vi11ain Patches
 
-Community patches for **Moovit 5.207.1.1819** on Android. Use Android’s location provider for navigation, load maps through MicroG-RE, reduce tracking and customize the launcher.
+My personal patch arsenal 🥰
 
 <a href="https://morphe.software/add-source?github=vi11ain/morphe-patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add vi11ain Patches to Morphe" height="48">
