@@ -1,3 +1,9 @@
+## [1.0.3](https://github.com/vi11ain/morphe-patches/compare/v1.0.2...v1.0.3) (2026-12-21)
+
+### 🐛 Bug Fixes
+
+* Search now works ([7142249](https://github.com/vi11ain/morphe-patches/commit/71422496485d0f4a1d37b9bebf454047d4d722c1))
+
 ## [1.0.2](https://github.com/vi11ain/morphe-patches/compare/v1.0.1...v1.0.2) (2026-12-21)
 
 ### 🐛 Bug Fixes

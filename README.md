@@ -18,11 +18,11 @@ For desktop patching, download the `.mpp` from the [latest release](https://gith
 ## Patches
 
 <!-- PATCHES_START -->
-> **[v1.0.2](https://github.com/vi11ain/morphe-patches/releases/tag/v1.0.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**8 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.3](https://github.com/vi11ain/morphe-patches/releases/tag/v1.0.3)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**9 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Moovit**](PATCHES.md#moovit-comtranzmate) | 8 | `5.207.1.1819` | [`com.tranzmate`](https://play.google.com/store/apps/details?id=com.tranzmate) |
+| 1 | [**Moovit**](PATCHES.md#moovit-comtranzmate) | 9 | `5.207.1.1819` | [`com.tranzmate`](https://play.google.com/store/apps/details?id=com.tranzmate) |
 <!-- PATCHES_END -->
 
 The defaults enable modern Places autocomplete, Android location, GmsCore support, telemetry blocking, removal of rating prompts and Unlock Moovit+. The app name and icon are unchanged unless selected. The local Moovit+ changes do not create a subscription or grant server-side access.
