@@ -7,6 +7,7 @@ animalsniffer = "2.0.1"
 gummy-bears = "0.16.0"
 
 [libraries]
+hiddenapibypass = { module = "org.lsposed.hiddenapibypass:hiddenapibypass", version = "4.3" }
 morphe-patches-library = { module = "io.github.morpheapp:morphe-patches-library", version = "2.4.1" }
 gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
 android-api-signature = { module = "com.toasttab.android:gummy-bears-api-26", version.ref = "gummy-bears" }

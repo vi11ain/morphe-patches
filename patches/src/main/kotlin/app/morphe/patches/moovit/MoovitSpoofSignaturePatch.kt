@@ -26,10 +26,7 @@ val moovitSpoofSignaturePatch = bytecodePatch(
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_MOOVIT)
-    dependsOn(moovitMapsApiKeyResourcePatch, sharedExtensionPatch)
-
-    mapsApiKeyOption()
-    forceGoogleMapsOption()
+    dependsOn(sharedExtensionPatch)
 
     execute {
         val appClass = mutableClassDefBy("Lcom/moovit/app/MoovitAppApplication;")
