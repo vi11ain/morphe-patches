@@ -23,7 +23,6 @@ val moovitUsePlacesNewPatch = bytecodePatch(
     default = true,
 ) {
     compatibleWith(COMPATIBILITY_MOOVIT)
-    dependsOn(moovitFixGoogleMapsPatch)
 
     execute {
         val legacyTypes = classDefByStrings(LEGACY_PROVIDER_MARKER, StringComparisonType.EQUALS)
