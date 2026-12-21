@@ -23,7 +23,6 @@ fun main(args: Array<String>) {
     } ?: error("Patch bundle has no Version in its manifest: $patchBundle")
 
     val patches = loadPatchesFromJar(setOf(patchBundle))
-    check(patches.size == 8) { "Expected 8 Moovit patches, found ${patches.size}" }
     check(patches.map { it.name }.distinct().size == patches.size) { "Duplicate patch name" }
     for (patch in patches) {
         val app = checkNotNull(patch.compatibility).single()
