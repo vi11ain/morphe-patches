@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/vi11ain/morphe-patches/compare/v1.0.0...v1.0.1) (2026-12-21)
+
+### 🐛 Bug Fixes
+
+* add spoof dependency ([398fedd](https://github.com/vi11ain/morphe-patches/commit/398fedd248d7699774f62adcd26ffff0a33f8e57))
+* remove patches size constraint ([dd80016](https://github.com/vi11ain/morphe-patches/commit/dd80016e233781f359a3d5b51e7458ff800b7399))
+
 ## 1.0.0 (2026-12-21)
 
 ### ✨ New Features
