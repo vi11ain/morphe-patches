@@ -1,3 +1,9 @@
+## [1.1.0-dev.1](https://github.com/vi11ain/morphe-patches/compare/v1.0.3...v1.1.0-dev.1) (2026-12-23)
+
+### ✨ New Features
+
+* **moovit:** unify branding options and match the splash screen to the Morphe icon ([c3aae2d](https://github.com/vi11ain/morphe-patches/commit/c3aae2d1c21a33bc837ff4ab116eea9b1f5bef2e))
+
 ## [1.0.3](https://github.com/vi11ain/morphe-patches/compare/v1.0.2...v1.0.3) (2026-12-21)
 
 ### 🐛 Bug Fixes
