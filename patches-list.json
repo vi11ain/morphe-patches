@@ -30,36 +30,9 @@
       "options": []
     },
     {
-      "name": "Change app icon",
-      "description": "Use a blue and teal smiling pin on black for the adaptive, round and standard launcher icons.",
-      "default": false,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "com.tranzmate",
-          "name": "Moovit",
-          "description": null,
-          "apkFileType": "APKM",
-          "appIconColor": "#1864E4",
-          "signatures": null,
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": "5.207.1.1819",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": "Download com.tranzmate v5.207.1.1819 (APKM) arm64-v8a 160-640dpi versionCode 1819 (BUNDLE) from APKMirror"
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Change app name",
-      "description": "Customize the launcher label. Defaults to Moovit Morphe.",
-      "default": false,
+      "name": "Branding",
+      "description": "Customize the app name, launcher icons and splash screen independently.",
+      "default": true,
       "category": null,
       "compatiblePackages": [
         {
@@ -83,9 +56,36 @@
       ],
       "options": [
         {
+          "key": "changeAppName",
+          "title": "Change app name",
+          "description": "Use the custom name in the launcher.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "changeAppIcon",
+          "title": "Change app icon",
+          "description": "Use the blue and teal pin on black for standard, round and adaptive icons.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "changeSplashScreen",
+          "title": "Change splash screen",
+          "description": "Show the Morphe pin and white Moovit logo on black in light and dark mode.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
           "key": "appName",
-          "title": "App name",
-          "description": "Name shown by the launcher.",
+          "title": "Custom app name",
+          "description": "Used only when Change app name is enabled.",
           "required": false,
           "type": "kotlin.String",
           "default": "Moovit Morphe",

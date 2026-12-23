@@ -4,7 +4,7 @@ Use the original Moovit 5.207.1.1819 APKM. Version 1.0.0 keeps the Android packa
 
 ## Default selection
 
-The default build enables Block Telemetry & Trackers, GmsCore support, Remove Rate Us Prompts, Unlock Moovit+, Use Android location provider and Use Places API (New). Change app name and Change app icon are optional. Both keep the original package ID.
+The default build enables Block Telemetry & Trackers, GmsCore support, Remove Rate Us Prompts, Unlock Moovit+, Use Android location provider and Use Places API (New). Branding and Spoof Signature are also enabled by default. Under Branding, check each switch independently. Verify that Change app name sets the launcher label to Moovit Morphe and Change app icon replaces the launcher icons. With Change splash screen enabled, cold start in light and dark mode and check for the blue and teal pin and white wordmark on black. Both keep the original package ID.
 
 ## Device checks
 
