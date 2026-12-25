@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0-dev.1** (`dev`) · **8 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0-dev.2** (`dev`) · **8 patches** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -12,7 +12,7 @@
 |---|---|
 | **Block Telemetry &amp; Trackers** | Neutralizes AppsFlyer, Braze, and Inneractive DEX dispatchers, disables analytics services/providers, and strips advertising permissions. |
 | **Branding** | Customize the app name, launcher icons and splash screen independently.<br><sub>Options: Change app name, Change app icon, Change splash screen, +1 more</sub> |
-| **GmsCore support** | Uses MicroG-RE for maps. By default keeps Moovit's original app ID and Google Play services for other features.<br><sub>Options: Use MicroG-RE for maps only, Use Google Play services for location</sub> |
+| **GmsCore support** | Uses MicroG-RE for maps. By default keeps Moovit's original app ID and Google Play services for other features.<br><sub>Options: MicroG package name, Use MicroG-RE for maps only, Use Google Play services for location</sub> |
 | **Remove Rate Us Prompts** | Suppresses the in-app rating prompt and its store redirect. |
 | **Spoof Signature** | Restores search by spoofing the original package signature. |
 | **Unlock Moovit+** | Uses the same local subscription state for startup, live updates, one-time checks and the Moovit+ tab. Does not grant server-side access. |
