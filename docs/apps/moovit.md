@@ -16,7 +16,9 @@ The default build enables Block Telemetry & Trackers, GmsCore support, Remove Ra
 
 ## GmsCore and map rendering
 
-Maps-only mode uses the MicroG-RE renderer when its signing certificate matches the tested 7.6.2 installation. Otherwise it falls back to the original Maps loader. Full service redirection is available by turning off maps-only mode. Its location setting affects the fused client only when the Android location patch is off.
+Under **GmsCore support**, set **MicroG package name** to match the installed package before patching. Both modes default to `app.morphe.android.gms` (8.x). Select `app.revanced.android.gms` for 7.x. Repatch Moovit if you switch package names.
+
+**Use MicroG-RE for maps only** keeps other services on Google Play services. If the selected renderer is unavailable or its signing certificate does not match the official MicroG-RE certificate, Moovit falls back to the original Maps loader. Turn off maps-only mode for full redirection. Its location setting affects the fused client only when the Android location patch is off.
 
 The native crash in [MicroG-RE issue 440](https://github.com/MorpheApp/MicroG-RE/issues/440) matches five captured Moovit traces. Both map type and style changes can trigger the same annotation layer lookup. Custom styles remain enabled. The Moovit bundle does not modify MicroG-RE.
 

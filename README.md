@@ -10,7 +10,7 @@ My personal patch arsenal 🥰
 
 1. Open the button above on Android, or add `https://github.com/vi11ain/morphe-patches` as a source in [Morphe Manager](https://morphe.software).
 2. Select an original **Moovit 5.207.1.1819** APKM (`com.tranzmate`, arm64-v8a). The patches target this exact version. No Moovit APK is distributed here.
-3. For the default maps configuration, install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases). The tested version is 7.6.2. Keep **Use MicroG-RE for maps only** enabled.
+3. Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases). In **GmsCore support**, leave **MicroG package name** at `app.morphe.android.gms` for 8.x or select `app.revanced.android.gms` for 7.x. Maps-only mode is enabled by default.
 4. Review the selection, patch and install. The package ID stays `com.tranzmate`. Android may reject an update signed with a different key. Back up any data you need before removing an existing installation.
 
 For desktop patching, download the `.mpp` from the [latest release](https://github.com/vi11ain/morphe-patches/releases/latest). Keep the same signing key for subsequent updates.
